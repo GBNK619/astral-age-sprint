@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Astral Age - Shot 2: The Crystal Canyon</title>
+<style>
+  html,body{margin:0;padding:0;width:1080px;height:1920px;overflow:hidden;background:#12082e;}
+  body{position:relative;}
+  svg{position:absolute;inset:0;display:block;}
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1080 1920" width="1080" height="1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12082e"/><stop offset="0.55" stop-color="#3a1560"/>
+      <stop offset="1" stop-color="#8a2a7a"/>
+    </linearGradient>
+    <linearGradient id="crysA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#aef6ff"/><stop offset="0.5" stop-color="#35c8ff"/>
+      <stop offset="1" stop-color="#1a5f9e"/>
+    </linearGradient>
+    <linearGradient id="crysB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd7f2"/><stop offset="0.5" stop-color="#ff5fb8"/>
+      <stop offset="1" stop-color="#7a1e6e"/>
+    </linearGradient>
+    <linearGradient id="crysC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8fbff"/><stop offset="0.5" stop-color="#7ad9ff"/>
+      <stop offset="1" stop-color="#2a6ea8"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241040"/><stop offset="1" stop-color="#0a0518"/>
+    </linearGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="astra">
+      <path d="M100 60 C 70 70 55 120 50 180 L 38 360 Q 100 375 162 360 L 150 180 C 145 120 130 70 100 60 Z" fill="#2b1250"/>
+      <path d="M100 60 C 80 90 72 140 70 200 L 66 360 L 100 368 L 100 60 Z" fill="#1c0b33" opacity="0.7"/>
+      <path d="M100 18 C 66 18 52 46 56 74 C 60 96 78 110 100 110 C 122 110 140 96 144 74 C 148 46 134 18 100 18 Z" fill="#1c0b33"/>
+      <ellipse cx="100" cy="72" rx="26" ry="30" fill="#0a0518"/>
+      <circle cx="90" cy="70" r="3.5" fill="#ffc46b" filter="url(#glow)"/>
+      <circle cx="110" cy="70" r="3.5" fill="#ffc46b" filter="url(#glow)"/>
+      <g filter="url(#glow)">
+        <circle cx="100" cy="150" r="16" fill="none" stroke="#ffb347" stroke-width="3"/>
+        <path d="M100 138 L106 156 L94 156 Z" fill="#ffd27a"/>
+        <circle cx="100" cy="150" r="4" fill="#ffe9b0"/>
+      </g>
+      <g transform="translate(158,210)">
+        <line x1="0" y1="0" x2="0" y2="-18" stroke="#3a1c66" stroke-width="4"/>
+        <g filter="url(#glow)">
+          <path d="M0 -34 L10 -18 L0 -2 L-10 -18 Z" fill="#8ff2ff"/>
+          <circle cx="0" cy="-18" r="5" fill="#e8fbff"/>
+        </g>
+      </g>
+    </g>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#sky)"/>
+  <ellipse cx="200" cy="380" rx="300" ry="140" fill="#ff2e88" opacity="0.4" filter="url(#soft)"/>
+  <ellipse cx="880" cy="520" rx="320" ry="150" fill="#35c8ff" opacity="0.38" filter="url(#soft)"/>
+  <g fill="#ffffff">
+    <circle cx="100" cy="110" r="3"/><circle cx="300" cy="70" r="2.4"/><circle cx="520" cy="130" r="3.2"/>
+    <circle cx="760" cy="80" r="2.6"/><circle cx="960" cy="160" r="3"/><circle cx="180" cy="240" r="2.2"/>
+    <circle cx="880" cy="300" r="2.8"/><circle cx="640" cy="230" r="2.2"/><circle cx="60" cy="360" r="2.6"/>
+    <circle cx="1020" cy="420" r="2.4"/>
+  </g>
+  <polygon points="60,1560 180,520 300,1560" fill="url(#crysA)"/>
+  <polygon points="180,520 240,900 300,1560 60,1560" fill="#1a5f9e" opacity="0.55"/>
+  <polygon points="760,1560 900,380 1040,1560" fill="url(#crysB)"/>
+  <polygon points="900,380 960,820 1040,1560 760,1560" fill="#5c1450" opacity="0.55"/>
+  <polygon points="330,1560 470,760 600,1560" fill="url(#crysC)"/>
+  <polygon points="470,760 520,1100 600,1560 330,1560" fill="#1a4a7a" opacity="0.55"/>
+  <polygon points="620,1560 700,980 790,1560" fill="url(#crysA)" opacity="0.9"/>
+  <polygon points="880,1560 960,900 1020,1560" fill="url(#crysC)" opacity="0.85"/>
+  <rect x="0" y="1560" width="1080" height="360" fill="url(#ground)"/>
+  <path d="M380 1920 L 500 1560 L 580 1560 L 700 1920 Z" fill="#3a1c66"/>
+  <path d="M500 1560 L 540 1560 L 560 1920 L 520 1920 Z" fill="#ffb347" opacity="0.35"/>
+  <use href="#astra" transform="translate(440,1180) scale(1.05)"/>
+  <ellipse cx="540" cy="1560" rx="200" ry="26" fill="#35c8ff" opacity="0.3" filter="url(#soft)"/>
+</svg>
+</body>
+</html>

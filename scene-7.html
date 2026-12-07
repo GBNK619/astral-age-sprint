@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Astral Age - Shot 8: The Gate Opens</title>
+<style>
+  html,body{margin:0;padding:0;width:1080px;height:1920px;overflow:hidden;background:#0b0620;}
+  body{position:relative;}
+  svg{position:absolute;inset:0;display:block;}
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1080 1920" width="1080" height="1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0620"/><stop offset="0.5" stop-color="#2c1054"/>
+      <stop offset="1" stop-color="#7a1e6e"/>
+    </linearGradient>
+    <linearGradient id="gate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.4" stop-color="#ffe9b0"/>
+      <stop offset="0.75" stop-color="#ff9a3d"/><stop offset="1" stop-color="#ff2e88"/>
+    </linearGradient>
+    <radialGradient id="burst" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="0.5" stop-color="#ffd27a" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ffd27a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="astra">
+      <path d="M100 60 C 70 70 55 120 50 180 L 38 360 Q 100 375 162 360 L 150 180 C 145 120 130 70 100 60 Z" fill="#2b1250"/>
+      <path d="M100 60 C 80 90 72 140 70 200 L 66 360 L 100 368 L 100 60 Z" fill="#1c0b33" opacity="0.7"/>
+      <path d="M100 18 C 66 18 52 46 56 74 C 60 96 78 110 100 110 C 122 110 140 96 144 74 C 148 46 134 18 100 18 Z" fill="#1c0b33"/>
+      <ellipse cx="100" cy="72" rx="26" ry="30" fill="#0a0518"/>
+      <circle cx="90" cy="70" r="3.5" fill="#ffc46b" filter="url(#glow)"/>
+      <circle cx="110" cy="70" r="3.5" fill="#ffc46b" filter="url(#glow)"/>
+      <g filter="url(#glow)">
+        <circle cx="100" cy="150" r="16" fill="none" stroke="#ffb347" stroke-width="3"/>
+        <path d="M100 138 L106 156 L94 156 Z" fill="#ffd27a"/>
+        <circle cx="100" cy="150" r="4" fill="#ffe9b0"/>
+      </g>
+      <g transform="translate(158,210)">
+        <line x1="0" y1="0" x2="0" y2="-18" stroke="#3a1c66" stroke-width="4"/>
+        <g filter="url(#glow)">
+          <path d="M0 -34 L10 -18 L0 -2 L-10 -18 Z" fill="#8ff2ff"/>
+          <circle cx="0" cy="-18" r="5" fill="#e8fbff"/>
+        </g>
+      </g>
+    </g>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#sky)"/>
+  <ellipse cx="200" cy="380" rx="280" ry="130" fill="#ff2e88" opacity="0.4" filter="url(#soft)"/>
+  <ellipse cx="900" cy="560" rx="300" ry="140" fill="#35c8ff" opacity="0.35" filter="url(#soft)"/>
+  <g fill="#ffffff">
+    <circle cx="100" cy="110" r="3"/><circle cx="320" cy="70" r="2.4"/><circle cx="560" cy="120" r="3.2"/>
+    <circle cx="790" cy="90" r="2.6"/><circle cx="970" cy="170" r="3"/><circle cx="180" cy="260" r="2.2"/>
+    <circle cx="880" cy="330" r="2.8"/><circle cx="660" cy="240" r="2.2"/><circle cx="70" cy="440" r="2.6"/>
+  </g>
+  <circle cx="540" cy="760" r="520" fill="url(#burst)" filter="url(#soft)"/>
+  <g filter="url(#glow)">
+    <rect x="390" y="330" width="300" height="1180" rx="150" fill="url(#gate)"/>
+    <rect x="390" y="330" width="300" height="1180" rx="150" fill="none" stroke="#ffe9b0" stroke-width="6"/>
+  </g>
+  <g stroke="#ffe9b0" stroke-width="5" opacity="0.85" filter="url(#glow)">
+    <line x1="540" y1="330" x2="540" y2="120"/>
+    <line x1="540" y1="330" x2="300" y2="180"/>
+    <line x1="540" y1="330" x2="780" y2="180"/>
+    <line x1="390" y1="700" x2="180" y2="620"/>
+    <line x1="690" y1="700" x2="900" y2="620"/>
+  </g>
+  <g fill="#ffffff" filter="url(#glow)">
+    <circle cx="540" cy="120" r="9"/><circle cx="300" cy="180" r="7"/><circle cx="780" cy="180" r="7"/>
+    <circle cx="180" cy="620" r="7"/><circle cx="900" cy="620" r="7"/>
+    <circle cx="400" cy="500" r="6"/><circle cx="680" cy="500" r="6"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle cx="540" cy="330" r="90" fill="none" stroke="#ffb347" stroke-width="6"/>
+    <circle cx="540" cy="330" r="70" fill="none" stroke="#ffd27a" stroke-width="3" stroke-dasharray="16 12"/>
+    <path d="M540 280 L556 344 L524 344 Z" fill="#ffd27a"/>
+  </g>
+  <rect x="0" y="1510" width="1080" height="410" fill="#0d0624"/>
+  <ellipse cx="540" cy="1510" rx="420" ry="60" fill="#ffb347" opacity="0.4" filter="url(#soft)"/>
+  <use href="#astra" transform="translate(320,1000) scale(2.2)"/>
+</svg>
+</body>
+</html>

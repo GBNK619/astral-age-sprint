@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Astral Age - Shot 4: The Floating Sigil Ring</title>
+<style>
+  html,body{margin:0;padding:0;width:1080px;height:1920px;overflow:hidden;background:#0d0624;}
+  body{position:relative;}
+  svg{position:absolute;inset:0;display:block;}
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1080 1920" width="1080" height="1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0624"/><stop offset="0.55" stop-color="#2c1054"/>
+      <stop offset="1" stop-color="#5c1a6e"/>
+    </linearGradient>
+    <radialGradient id="ringglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.55" stop-color="#ffb347" stop-opacity="0"/>
+      <stop offset="0.8" stop-color="#ffb347" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffe9b0" stop-opacity="0.9"/>
+    </radialGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a2a7a"/><stop offset="1" stop-color="#160a30"/>
+    </linearGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="astra">
+      <path d="M100 60 C 70 70 55 120 50 180 L 38 360 Q 100 375 162 360 L 150 180 C 145 120 130 70 100 60 Z" fill="#2b1250"/>
+      <path d="M100 60 C 80 90 72 140 70 200 L 66 360 L 100 368 L 100 60 Z" fill="#1c0b33" opacity="0.7"/>
+      <path d="M100 18 C 66 18 52 46 56 74 C 60 96 78 110 100 110 C 122 110 140 96 144 74 C 148 46 134 18 100 18 Z" fill="#1c0b33"/>
+      <ellipse cx="100" cy="72" rx="26" ry="30" fill="#0a0518"/>
+      <circle cx="90" cy="70" r="3.5" fill="#ffc46b" filter="url(#glow)"/>
+      <circle cx="110" cy="70" r="3.5" fill="#ffc46b" filter="url(#glow)"/>
+      <g filter="url(#glow)">
+        <circle cx="100" cy="150" r="16" fill="none" stroke="#ffb347" stroke-width="3"/>
+        <path d="M100 138 L106 156 L94 156 Z" fill="#ffd27a"/>
+        <circle cx="100" cy="150" r="4" fill="#ffe9b0"/>
+      </g>
+      <g transform="translate(158,210)">
+        <line x1="0" y1="0" x2="0" y2="-18" stroke="#3a1c66" stroke-width="4"/>
+        <g filter="url(#glow)">
+          <path d="M0 -34 L10 -18 L0 -2 L-10 -18 Z" fill="#8ff2ff"/>
+          <circle cx="0" cy="-18" r="5" fill="#e8fbff"/>
+        </g>
+      </g>
+    </g>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#sky)"/>
+  <ellipse cx="180" cy="700" rx="280" ry="140" fill="#35c8ff" opacity="0.35" filter="url(#soft)"/>
+  <ellipse cx="920" cy="900" rx="300" ry="150" fill="#ff2e88" opacity="0.3" filter="url(#soft)"/>
+  <g fill="#ffffff">
+    <circle cx="110" cy="120" r="3"/><circle cx="320" cy="80" r="2.4"/><circle cx="560" cy="130" r="3.2"/>
+    <circle cx="780" cy="90" r="2.6"/><circle cx="970" cy="180" r="3"/><circle cx="190" cy="300" r="2.2"/>
+    <circle cx="890" cy="340" r="2.8"/><circle cx="640" cy="260" r="2.2"/><circle cx="70" cy="460" r="2.6"/>
+  </g>
+  <circle cx="540" cy="620" r="400" fill="url(#ringglow)" filter="url(#glow)"/>
+  <circle cx="540" cy="620" r="330" fill="none" stroke="#ffb347" stroke-width="10" filter="url(#glow)"/>
+  <circle cx="540" cy="620" r="300" fill="none" stroke="#ffd27a" stroke-width="3" stroke-dasharray="26 18"/>
+  <g fill="#ffe9b0" filter="url(#glow)">
+    <circle cx="540" cy="290" r="14"/><circle cx="870" cy="620" r="14"/><circle cx="540" cy="950" r="14"/>
+    <circle cx="210" cy="620" r="14"/>
+    <circle cx="773" cy="387" r="10"/><circle cx="773" cy="853" r="10"/>
+    <circle cx="307" cy="387" r="10"/><circle cx="307" cy="853" r="10"/>
+  </g>
+  <g fill="#ff5fb8" filter="url(#glow)">
+    <circle cx="540" cy="620" r="60" fill="none" stroke="#ff5fb8" stroke-width="5"/>
+    <path d="M540 570 L556 636 L524 636 Z" fill="#ffd27a"/>
+  </g>
+  <polygon points="180,1180 260,1120 300,1200 220,1260" fill="url(#rock)"/>
+  <polygon points="820,1080 920,1030 960,1110 860,1170" fill="url(#rock)"/>
+  <polygon points="420,1300 480,1260 510,1320 450,1360" fill="url(#rock)"/>
+  <polygon points="640,1240 700,1200 730,1260 670,1290" fill="url(#rock)"/>
+  <rect x="0" y="1560" width="1080" height="360" fill="#12082e"/>
+  <ellipse cx="540" cy="1560" rx="380" ry="50" fill="#ffb347" opacity="0.3" filter="url(#soft)"/>
+  <use href="#astra" transform="translate(420,1120) scale(1.25)"/>
+</svg>
+</body>
+</html>

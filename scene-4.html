@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Astral Age - Shot 5: The Nebula Waterfall</title>
+<style>
+  html,body{margin:0;padding:0;width:1080px;height:1920px;overflow:hidden;background:#0b0620;}
+  body{position:relative;}
+  svg{position:absolute;inset:0;display:block;}
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1080 1920" width="1080" height="1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0620"/><stop offset="0.5" stop-color="#2c1054"/>
+      <stop offset="1" stop-color="#5c1a6e"/>
+    </linearGradient>
+    <linearGradient id="fall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe9b0"/><stop offset="0.25" stop-color="#ff5fb8"/>
+      <stop offset="0.6" stop-color="#35c8ff"/><stop offset="1" stop-color="#7ad9ff"/>
+    </linearGradient>
+    <linearGradient id="pool" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#35c8ff"/><stop offset="1" stop-color="#0b0620"/>
+    </linearGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="astra">
+      <path d="M100 60 C 70 70 55 120 50 180 L 38 360 Q 100 375 162 360 L 150 180 C 145 120 130 70 100 60 Z" fill="#2b1250"/>
+      <path d="M100 60 C 80 90 72 140 70 200 L 66 360 L 100 368 L 100 60 Z" fill="#1c0b33" opacity="0.7"/>
+      <path d="M100 18 C 66 18 52 46 56 74 C 60 96 78 110 100 110 C 122 110 140 96 144 74 C 148 46 134 18 100 18 Z" fill="#1c0b33"/>
+      <ellipse cx="100" cy="72" rx="26" ry="30" fill="#0a0518"/>
+      <circle cx="90" cy="70" r="3.5" fill="#ffc46b" filter="url(#glow)"/>
+      <circle cx="110" cy="70" r="3.5" fill="#ffc46b" filter="url(#glow)"/>
+      <g filter="url(#glow)">
+        <circle cx="100" cy="150" r="16" fill="none" stroke="#ffb347" stroke-width="3"/>
+        <path d="M100 138 L106 156 L94 156 Z" fill="#ffd27a"/>
+        <circle cx="100" cy="150" r="4" fill="#ffe9b0"/>
+      </g>
+      <g transform="translate(158,210)">
+        <line x1="0" y1="0" x2="0" y2="-18" stroke="#3a1c66" stroke-width="4"/>
+        <g filter="url(#glow)">
+          <path d="M0 -34 L10 -18 L0 -2 L-10 -18 Z" fill="#8ff2ff"/>
+          <circle cx="0" cy="-18" r="5" fill="#e8fbff"/>
+        </g>
+      </g>
+    </g>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#sky)"/>
+  <ellipse cx="200" cy="300" rx="300" ry="140" fill="#ff2e88" opacity="0.4" filter="url(#soft)"/>
+  <ellipse cx="900" cy="420" rx="300" ry="140" fill="#35c8ff" opacity="0.35" filter="url(#soft)"/>
+  <g fill="#ffffff">
+    <circle cx="110" cy="110" r="3"/><circle cx="330" cy="70" r="2.4"/><circle cx="560" cy="120" r="3.2"/>
+    <circle cx="790" cy="90" r="2.6"/><circle cx="970" cy="170" r="3"/><circle cx="180" cy="260" r="2.2"/>
+    <circle cx="880" cy="330" r="2.8"/><circle cx="660" cy="240" r="2.2"/><circle cx="70" cy="420" r="2.6"/>
+  </g>
+  <ellipse cx="540" cy="180" rx="420" ry="120" fill="#ffe9b0" opacity="0.5" filter="url(#soft)"/>
+  <path d="M420 240 C 380 500 460 800 420 1080 C 400 1250 440 1400 420 1520 L 660 1520 C 640 1400 680 1250 660 1080 C 620 800 700 500 660 240 Z" fill="url(#fall)" opacity="0.92" filter="url(#glow)"/>
+  <path d="M480 300 C 470 600 500 900 480 1200 C 475 1350 485 1450 480 1520 L 600 1520 C 595 1450 605 1350 600 1200 C 580 900 610 600 600 300 Z" fill="#e8fbff" opacity="0.5"/>
+  <path d="M540 260 C 530 500 560 800 540 1100 C 535 1250 545 1400 540 1520 L 580 1520 C 575 1400 585 1250 580 1100 C 570 800 590 500 580 260 Z" fill="#ffffff" opacity="0.35"/>
+  <polygon points="120,1520 260,900 340,1520" fill="#1c0b33"/>
+  <polygon points="740,1520 820,900 960,1520" fill="#1c0b33"/>
+  <rect x="0" y="1520" width="1080" height="400" fill="url(#pool)"/>
+  <ellipse cx="540" cy="1560" rx="420" ry="60" fill="#ffffff" opacity="0.5" filter="url(#soft)"/>
+  <g opacity="0.7">
+    <rect x="180" y="1620" width="720" height="5" fill="#ffffff"/>
+    <rect x="280" y="1700" width="520" height="5" fill="#ffd27a"/>
+    <rect x="140" y="1790" width="800" height="5" fill="#8ff2ff"/>
+  </g>
+  <use href="#astra" transform="translate(430,1130) scale(1.1)"/>
+</svg>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Astral Age - Shot 1: The Traveller Wakes</title>
+<style>
+  html,body{margin:0;padding:0;width:1080px;height:1920px;overflow:hidden;background:#0b0620;}
+  body{position:relative;font-family:'Arial Black',Arial,Helvetica,sans-serif;}
+  svg{position:absolute;inset:0;display:block;}
+  .title{position:absolute;top:170px;left:0;width:1080px;text-align:center;color:#ffe9b0;
+    font-size:118px;font-weight:900;letter-spacing:22px;line-height:1.05;
+    text-shadow:0 0 34px #ff9a3d,0 0 90px #ff2e88;}
+  .subtitle{position:absolute;top:330px;left:0;width:1080px;text-align:center;color:#bfefff;
+    font-size:34px;font-weight:700;letter-spacing:14px;
+    text-shadow:0 0 22px #35c8ff;}
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1080 1920" width="1080" height="1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0620"/><stop offset="0.45" stop-color="#2c1054"/>
+      <stop offset="0.72" stop-color="#7a1e6e"/><stop offset="0.85" stop-color="#c93a6e"/>
+      <stop offset="1" stop-color="#ff7a3d"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe98a"/><stop offset="0.5" stop-color="#ff9a3d"/>
+      <stop offset="1" stop-color="#ff2e88"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d1660"/><stop offset="0.4" stop-color="#1c0b33"/>
+      <stop offset="1" stop-color="#0b0620"/>
+    </linearGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="astra">
+      <path d="M100 60 C 70 70 55 120 50 180 L 38 360 Q 100 375 162 360 L 150 180 C 145 120 130 70 100 60 Z" fill="#2b1250"/>
+      <path d="M100 60 C 80 90 72 140 70 200 L 66 360 L 100 368 L 100 60 Z" fill="#1c0b33" opacity="0.7"/>
+      <path d="M100 18 C 66 18 52 46 56 74 C 60 96 78 110 100 110 C 122 110 140 96 144 74 C 148 46 134 18 100 18 Z" fill="#1c0b33"/>
+      <ellipse cx="100" cy="72" rx="26" ry="30" fill="#0a0518"/>
+      <circle cx="90" cy="70" r="3.5" fill="#ffc46b" filter="url(#glow)"/>
+      <circle cx="110" cy="70" r="3.5" fill="#ffc46b" filter="url(#glow)"/>
+      <g filter="url(#glow)">
+        <circle cx="100" cy="150" r="16" fill="none" stroke="#ffb347" stroke-width="3"/>
+        <path d="M100 138 L106 156 L94 156 Z" fill="#ffd27a"/>
+        <circle cx="100" cy="150" r="4" fill="#ffe9b0"/>
+      </g>
+      <g transform="translate(158,210)">
+        <line x1="0" y1="0" x2="0" y2="-18" stroke="#3a1c66" stroke-width="4"/>
+        <g filter="url(#glow)">
+          <path d="M0 -34 L10 -18 L0 -2 L-10 -18 Z" fill="#8ff2ff"/>
+          <circle cx="0" cy="-18" r="5" fill="#e8fbff"/>
+        </g>
+      </g>
+    </g>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#sky)"/>
+  <ellipse cx="180" cy="420" rx="260" ry="130" fill="#ff2e88" opacity="0.45" filter="url(#soft)"/>
+  <ellipse cx="920" cy="620" rx="300" ry="150" fill="#35c8ff" opacity="0.4" filter="url(#soft)"/>
+  <ellipse cx="540" cy="180" rx="340" ry="110" fill="#8a4dff" opacity="0.35" filter="url(#soft)"/>
+  <g fill="#ffffff">
+    <circle cx="90" cy="120" r="3"/><circle cx="240" cy="80" r="2.4"/><circle cx="420" cy="150" r="3.4"/>
+    <circle cx="640" cy="90" r="2.6"/><circle cx="820" cy="140" r="3"/><circle cx="980" cy="90" r="2.2"/>
+    <circle cx="150" cy="260" r="2.2"/><circle cx="760" cy="260" r="3"/><circle cx="950" cy="330" r="2.4"/>
+    <circle cx="330" cy="300" r="2"/><circle cx="540" cy="240" r="2.6"/><circle cx="60" cy="430" r="2.6"/>
+    <circle cx="1010" cy="480" r="2.8"/><circle cx="470" cy="60" r="2"/>
+  </g>
+  <circle cx="540" cy="1080" r="330" fill="url(#sun)" filter="url(#glow)"/>
+  <g fill="#2c1054">
+    <rect x="210" y="1150" width="660" height="16"/>
+    <rect x="210" y="1190" width="660" height="22"/>
+    <rect x="210" y="1238" width="660" height="30"/>
+    <rect x="210" y="1294" width="660" height="40"/>
+  </g>
+  <rect x="0" y="1330" width="1080" height="590" fill="url(#sea)"/>
+  <g opacity="0.8">
+    <rect x="120" y="1420" width="840" height="6" fill="#ff9a3d" opacity="0.7"/>
+    <rect x="220" y="1500" width="640" height="5" fill="#35c8ff" opacity="0.6"/>
+    <rect x="80" y="1600" width="920" height="6" fill="#ff2e88" opacity="0.55"/>
+    <rect x="300" y="1720" width="480" height="5" fill="#ffd27a" opacity="0.6"/>
+  </g>
+  <ellipse cx="540" cy="1330" rx="420" ry="60" fill="#ff7a3d" opacity="0.35" filter="url(#soft)"/>
+  <use href="#astra" transform="translate(320,1000) scale(2.2)"/>
+</svg>
+<div class="title">ASTRAL AGE</div>
+<div class="subtitle">ONE MINUTE OF STAR MAGIC</div>
+</body>
+</html>

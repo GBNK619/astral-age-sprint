@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Astral Age - Shot 3: The Chrome Monolith Field</title>
+<style>
+  html,body{margin:0;padding:0;width:1080px;height:1920px;overflow:hidden;background:#0a0a24;}
+  body{position:relative;}
+  svg{position:absolute;inset:0;display:block;}
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1080 1920" width="1080" height="1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0a24"/><stop offset="0.6" stop-color="#1c2a6e"/>
+      <stop offset="1" stop-color="#4a2a8a"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5a6a8a"/><stop offset="0.25" stop-color="#e8f2ff"/>
+      <stop offset="0.5" stop-color="#8a9ab8"/><stop offset="0.75" stop-color="#f4f8ff"/>
+      <stop offset="1" stop-color="#4a5a78"/>
+    </linearGradient>
+    <linearGradient id="chromeB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3a2a5a"/><stop offset="0.3" stop-color="#c9b8ff"/>
+      <stop offset="0.6" stop-color="#6a5a9a"/><stop offset="1" stop-color="#2a1a4a"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141432"/><stop offset="1" stop-color="#050510"/>
+    </linearGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="astra">
+      <path d="M100 60 C 70 70 55 120 50 180 L 38 360 Q 100 375 162 360 L 150 180 C 145 120 130 70 100 60 Z" fill="#2b1250"/>
+      <path d="M100 60 C 80 90 72 140 70 200 L 66 360 L 100 368 L 100 60 Z" fill="#1c0b33" opacity="0.7"/>
+      <path d="M100 18 C 66 18 52 46 56 74 C 60 96 78 110 100 110 C 122 110 140 96 144 74 C 148 46 134 18 100 18 Z" fill="#1c0b33"/>
+      <ellipse cx="100" cy="72" rx="26" ry="30" fill="#0a0518"/>
+      <circle cx="90" cy="70" r="3.5" fill="#ffc46b" filter="url(#glow)"/>
+      <circle cx="110" cy="70" r="3.5" fill="#ffc46b" filter="url(#glow)"/>
+      <g filter="url(#glow)">
+        <circle cx="100" cy="150" r="16" fill="none" stroke="#ffb347" stroke-width="3"/>
+        <path d="M100 138 L106 156 L94 156 Z" fill="#ffd27a"/>
+        <circle cx="100" cy="150" r="4" fill="#ffe9b0"/>
+      </g>
+      <g transform="translate(158,210)">
+        <line x1="0" y1="0" x2="0" y2="-18" stroke="#3a1c66" stroke-width="4"/>
+        <g filter="url(#glow)">
+          <path d="M0 -34 L10 -18 L0 -2 L-10 -18 Z" fill="#8ff2ff"/>
+          <circle cx="0" cy="-18" r="5" fill="#e8fbff"/>
+        </g>
+      </g>
+    </g>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#sky)"/>
+  <ellipse cx="260" cy="400" rx="300" ry="140" fill="#35c8ff" opacity="0.35" filter="url(#soft)"/>
+  <ellipse cx="860" cy="300" rx="280" ry="130" fill="#ff5fb8" opacity="0.3" filter="url(#soft)"/>
+  <g fill="#ffffff">
+    <circle cx="120" cy="100" r="3"/><circle cx="340" cy="70" r="2.4"/><circle cx="560" cy="140" r="3.2"/>
+    <circle cx="780" cy="90" r="2.6"/><circle cx="980" cy="170" r="3"/><circle cx="200" cy="250" r="2.2"/>
+    <circle cx="900" cy="330" r="2.8"/><circle cx="660" cy="240" r="2.2"/><circle cx="80" cy="380" r="2.6"/>
+  </g>
+  <g>
+    <rect x="90" y="420" width="150" height="1120" rx="70" fill="url(#chrome)"/>
+    <rect x="90" y="420" width="8" height="1120" fill="#ffb347" opacity="0.8"/>
+    <rect x="300" y="300" width="180" height="1240" rx="85" fill="url(#chromeB)"/>
+    <rect x="300" y="300" width="8" height="1240" fill="#35c8ff" opacity="0.8"/>
+    <rect x="560" y="480" width="150" height="1060" rx="70" fill="url(#chrome)"/>
+    <rect x="560" y="480" width="8" height="1060" fill="#ff5fb8" opacity="0.8"/>
+    <rect x="770" y="330" width="200" height="1210" rx="90" fill="url(#chromeB)"/>
+    <rect x="770" y="330" width="8" height="1210" fill="#ffd27a" opacity="0.8"/>
+  </g>
+  <rect x="0" y="1540" width="1080" height="380" fill="url(#ground)"/>
+  <g opacity="0.5">
+    <rect x="110" y="1560" width="110" height="240" fill="#8a9ab8"/>
+    <rect x="320" y="1560" width="140" height="300" fill="#6a5a9a"/>
+    <rect x="580" y="1560" width="110" height="220" fill="#8a9ab8"/>
+    <rect x="790" y="1560" width="160" height="280" fill="#6a5a9a"/>
+  </g>
+  <ellipse cx="540" cy="1540" rx="360" ry="40" fill="#35c8ff" opacity="0.25" filter="url(#soft)"/>
+  <use href="#astra" transform="translate(430,1120) scale(1.15)"/>
+</svg>
+</body>
+</html>
